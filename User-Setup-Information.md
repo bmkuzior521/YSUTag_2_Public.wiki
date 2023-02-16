@@ -28,3 +28,26 @@ At this point you need to configure the hardware to flash the firmware to the bo
 
 ## Step 3
 
+# For developers
+
+The YSUTag should be relatively simple to start working with. You will require a few items before you get started.
+
+* TI Launchpad with JTAG debugger _(with the TI debugging Micro-USB cable)_
+* YSU SensorTag PCB
+* 10 pin JTAG Cable
+* GitHub Desktop _(or through the terminal if you prefer)
+* Code Composer Studio
+* TI SDK 6.30.1 (this will not be the latest version)
+
+## Step 1
+
+Follow the instructions as given above to clone the repository on your PC.
+
+## Step 2
+
+Install TI's Code Composer Studio and the appropriate SDK. This will take some time for it to install.
+
+## Step 3 
+
+To import the project
+
