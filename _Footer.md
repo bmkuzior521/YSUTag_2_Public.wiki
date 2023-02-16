@@ -14,3 +14,4 @@
 
 ## TI
 * CC1352P7 Info: https://www.ti.com/product/CC1352P7
+* SDK Download (6.30.01): https://www.ti.com/tool/download/SIMPLELINK-CC13XX-CC26XX-SDK 
