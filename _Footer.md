@@ -13,3 +13,4 @@
 ## BME688
 
 ## TI
+* CC1352P7 Info: https://www.ti.com/product/CC1352P7
