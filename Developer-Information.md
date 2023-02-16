@@ -34,3 +34,7 @@ This sensor is more complex, Bosch's API is in use for this.
 # Interfaces
 This will detail creating interfaces for various uses
 
+# SYSCFG Tool
+
+The System Configuration allows the user to setup the SoC's peripherals through a GUI. This tool is relatively self explanatory. The setup for GPIOs, SPI, BLE, ADC, etc. are done here. To include this in your files use #include "ti_driver_config.h"
+
