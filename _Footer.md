@@ -8,6 +8,7 @@
 
 
 ## ADXL343
+* Datasheet: https://www.analog.com/media/en/technical-documentation/data-sheets/adxl343.pdf
 
 ## BME688
 
