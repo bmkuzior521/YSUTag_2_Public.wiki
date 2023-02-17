@@ -37,6 +37,18 @@ It may be necessary to make changes to the board, where adding sensors may be ne
 
 ### RTOS Task
 
+To add support for a new sensor using an RTOS task, a few things must be done. Depending on the interfaces required of the sensor, adjustments might be needed in the SYSCFG tool. All of the MCUs peripherals are controlled here (I2C, SPI, ADC, UART, etc.). Create the proper configuration for the sensor in use. The next thing that is also needed to be done is allowing extra tasks in the ICall. This setting is found in SYSCFG -> BLE -> Call, increase it by the number of tasks you are creating.
+
+From here, you will need to create a directory for your sensor, create it under the application folder. Like the other sensors, create subdirectories for BLE and Sensor Driver. The RTOS files sensorname.c & sensorname.h can be created from the branch on GitHub titled "New Sensors". Simply rename the SENSOR placeholder with the name of your new sensor.
+
+Next, you will need to create BLE services for your sensor. TI has a tool to do this automatically. This will save a headache. Place the generated files inside of the BLE folder for the new sensor.
+
+After creating the service you will need to add them into the SimplePeripheral.c file. A few edits must be made here... 
+
+Finally, in the driver folder create a .c and .h file to controller your sensor measurement. Refer to ADXL343 for detailed comments on how this was accomplished.
+
+Additional folders can be added if the Sensor has an API.
+
 ### Polling
 
 # Interfaces
