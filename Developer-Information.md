@@ -31,6 +31,14 @@ This sensor is the simplest of the sensors on board. There is no API used, so we
 ## BME688 
 This sensor is more complex, Bosch's API is in use for this. 
 
+## Adding New Sensors
+
+It may be necessary to make changes to the board, where adding sensors may be necessary. This should be a relatively easy process to do as long as the SoC is not changed. There are two approaches to accomplish this: using an RTOS task and polling.
+
+### RTOS Task
+
+### Polling
+
 # Interfaces
 This will detail creating interfaces for various uses
 
