@@ -11,7 +11,7 @@
 * Datasheet: https://www.analog.com/media/en/technical-documentation/data-sheets/adxl343.pdf
 
 ## BME688
-
+* Webpage: https://www.bosch-sensortec.com/products/environmental-sensors/gas-sensors/bme688/
 ## TI
 * CC1352P7 Info: https://www.ti.com/product/CC1352P7
 * Code Composer Studio (12.0 minimum): https://www.ti.com/tool/download/CCSTUDIO/12.2.0
