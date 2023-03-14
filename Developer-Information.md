@@ -56,6 +56,8 @@ Additional folders can be added if the Sensor has an API.
 
 ### Polling
 
+If you prefer to poll the sensor as opposed to creating an RTOS Task to operate it. Simply refer to the SimplePeripheral.c file, and call your sensor poll function at the //Poll your sensor HERE section.
+
 # Interfaces
 This will detail creating interfaces for various uses. We use interfaces in this application for the various MCU peripherals, such as I2C, SPI, or ADC. The reason for this, is to prevent the SoC from trying to acquire the interface for various tasks at the same time. 
 
