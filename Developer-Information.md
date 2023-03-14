@@ -23,7 +23,7 @@ This section will give an introduction to all of the sensors.
 
 The AD5941 is an analog front end (AFE) from Analog Devices. This device can be configured for a variety of electro-chemical measurements (some require external hardware). The current iteration of the PCB is setup with two jumpers connecting to pins on the AD5941. 
 
-This sensor provides an API from Analog Devices GitHub (link in footer). With the way the code is setup in this file, if you wish to change the type of measurement, simply replace the AD5941main.c and add the application files to the APP_5941 folder. The porting.c **MUST not be changed** as the file manages the SPI interface, the GPIOs, the interrupts, and the delays. Only make edits to this file when absolutely needed.
+This sensor provides an API from Analog Devices GitHub (link in footer). With the way the code is setup in this file, if you wish to change the type of measurement, simply replace the AD5941main.c and add the application files to the APP_5941 folder. The porting.c **MUST not be changed** unless absolutely necessary, as the file manages the SPI interface, the GPIOs, the interrupts, and the delays. Only make edits to this file when absolutely needed.
 
 ## ADXL343
 This sensor is the simplest of the sensors on board. There is no API used, so we simply read/write the appropriate registers within driver.c file. 
