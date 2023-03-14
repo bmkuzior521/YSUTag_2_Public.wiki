@@ -29,7 +29,12 @@ This sensor provides an API from Analog Devices GitHub (link in footer). With th
 This sensor is the simplest of the sensors on board. There is no API used, so we simply read/write the appropriate registers within driver.c file. 
 
 ## BME688 
+
+### BME Embedded Side
 This sensor is more complex, Bosch's API is in use for this. 
+
+### BME AI Studio
+Bosch created an AI Studio to train the sensor in different configurations to detect gases. More documentation to follow.
 
 ## Adding New Sensors
 
